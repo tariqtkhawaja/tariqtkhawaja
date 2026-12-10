@@ -11,7 +11,7 @@ skills, helping others to succeed, and solving problems in a creative way.
 - 🌱 Currently learning: **Next.js, TypeScript, Vite**
 - 🔭 Working on: **Toad**
 - 🌍 Languages: **JavaScript, TypeScript**
-- 📫 How to reach me: **tariqkhawaja26@live.com**
+- 📫 How to reach me: **tariqkhawaja.jobs@proton.me**
 - ⚡ Fun fact: **Outside of coding my hobbies include Brazilian Jiu Jitsu and tabletop roleplaying games.**
 
 ## My Skills 🧠
