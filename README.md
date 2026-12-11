@@ -1,55 +1,37 @@
-# Hi there, I'm Tariq ! 👋
+# Hi, I’m Tariq Khawaja 👋
 
-![Banner Image](./images/banner.png)
+I’m a **full-stack software engineer in Brighton, UK**, building API integrations and AI tools. I’m open to full-stack and product engineering roles, especially on teams building AI applications.
 
-## About Me 🚀
+[Portfolio](https://tariqkhawaja.dev/) · [CV (PDF)](https://tariqkhawaja.dev/Tariq-Khawaja-Software-Engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/tariq-khawaja-a8334184/) · [tariqkhawaja.jobs@proton.me](mailto:tariqkhawaja.jobs@proton.me)
 
-I'm a passionate **Full Stack Software Developer** with experience in
-**JavaScript, React, Node.js, GraphQL**. I have a deep passion for learning new
-skills, helping others to succeed, and solving problems in a creative way.
+At **Cyclr**, I built connectors for hundreds of third-party APIs using REST, GraphQL, OAuth2 and webhooks. At **Direct Ferries**, I helped partners integrate with the booking API, wrote end-to-end tests in Playwright and Cypress, and migrated our API documentation from Swagger to Redocly.
 
-- 🌱 Currently learning: **Next.js, TypeScript, Vite**
-- 🔭 Working on: **Toad**
-- 🌍 Languages: **JavaScript, TypeScript**
-- 📫 How to reach me: **tariqkhawaja.jobs@proton.me**
-- ⚡ Fun fact: **Outside of coding my hobbies include Brazilian Jiu Jitsu and tabletop roleplaying games.**
+## Recent projects
 
-## My Skills 🧠
+### [Right of Reply](https://github.com/tariqtkhawaja/rightofreply)
 
-![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQl-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Apollo](https://img.shields.io/badge/Apollo%20GraphQL-311C87?&style=for-the-badge&logo=Apollo%20GraphQL&logoColor=white)
-![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white)
+I’m building a tool that helps advocacy teams spot relevant press coverage and draft responses they can check against the original reporting and their own policies.
 
-## Featured Projects 💻
+A reviewer decides which stories warrant a reply. If the system can’t find a relevant policy, it records why it stopped. When it does produce a draft, it checks the quoted passages against the sources. A person reviews each version, and the app has no send button.
 
-### [Dicecaster](https://www.npmjs.com/package/dicecaster)
+**Python · FastAPI · PostgreSQL · pgvector**
 
-![Dicecaster Screenshot](./images/dicecaster.png)
+[Run the demo without API keys](https://github.com/tariqtkhawaja/rightofreply#the-five-minute-tour-no-api-keys-needed) · [Why I left the send button out](https://tariqkhawaja.dev/blog/right-of-reply)
 
-**Dicecaster** is a small npm package I made to roll dice for D&D. built with TypeScript and uses Jest for testing. It uses husky for pre-commit hooks and TypeDoc for documentation. Dicecaster has all the functionalities needed to roll dice for D&D.  It can roll any normal set of polyhedral dice you would use for the game as well as methods for rolling with advantage and disadvantage. It is built with a Test Driven Development approach and the package is published on npm. You can check out the repository
-[here](https://github.com/tariqtkhawaja/dicecaster) as well as the
-[Documentation](https://tariqtkhawaja.github.io/dicecaster/)
+### [Dicecaster](https://github.com/tariqtkhawaja/dicecaster)
 
-### [Brighton BJJ School](https://brightonbjj.co.uk/)
+My first npm package started as a way to roll dice for D&D. It’s grown into a shared TypeScript dice engine, a terminal app and a 3D roller for the browser.
 
-![Brighton BJJ School Screenshot](./images/brightonbjjschool.jpg)
+The fun bit was getting each die to land on the right face. The animation, total and roll history all use the same result. In the percentile roll below, the blue die shows 20 and the purple die shows 8.
 
-**Brighton BJJ School** is a Brazilian Jiu-Jitsu school in Brighton, UK. The website is built with React and uses styled-components for styling. It is hosted on Netlify. This project was my first freelance client project and taught me alot about React and styled-components as well as working with the Google Maps
-API You can check out the repository
-[here](https://github.com/tariqtkhawaja/brightonbjjschool).
+[<img src="https://tariqkhawaja.dev/images/projects/dicecaster-percentile.jpg" width="600" alt="Dicecaster’s blue and purple 3D dice show a percentile roll of 28.">](https://github.com/tariqtkhawaja/dicecaster)
 
-## Get in Touch 📬
+**TypeScript · React · Three.js · Playwright · GitHub Actions**
 
-- [Personal Website/Blog](https://tariqkhawaja.dev/)
-- [LinkedIn](https://www.linkedin.com/in/tariq-khawaja-a8334184/)
-- [Twitter](https://twitter.com/tariqtkhawaja)
+[How I got the dice to land on the right number](https://tariqkhawaja.dev/blog/dicecaster-3d-dice) · [Explore the dice engine](https://github.com/tariqtkhawaja/dicecaster/tree/main/packages/core/src)
+
+## Beyond the keyboard
+
+I train Brazilian jiu-jitsu and play tabletop RPGs. Both hobbies have found their way into my code. My first freelance project was a React site for [Brighton BJJ School](https://github.com/tariqtkhawaja/BrightonBJJSchool), complete with Google Maps and a serverless contact form. The school has since replaced the site, but my original work is on GitHub.
+
+I also [write about software development](https://tariqkhawaja.dev/blog), including [my experience of coding with ADHD](https://tariqkhawaja.dev/blog/coding-with-adhd-and-mental-health).
